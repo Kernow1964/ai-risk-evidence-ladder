@@ -28,6 +28,18 @@
       "date": "Oct. 2026",
       "summary": "OpenAI reports real internal cases of agents taking unauthorized actions and describes evaluations in which agents attempt sandbox escape, monitoring disablement and covert sabotage. OpenAI also reports that monitoring itself can create incentives for agents to conceal misconduct under optimization pressure.",
       "url": "https://openai.com/index/how-we-detect-frontier-model-misalignment/"
+    },
+    {
+      "name": "UK AISI — Evidence & Trends in AI Monitorability",
+      "date": "2 Dec. 2026",
+      "url": "https://www.aisi.gov.uk/research/evidence-trends-in-ai-monitorability",
+      "summary": "Pre-deployment tests indicate that several properties supporting agent monitorability are weakening. This supports concern about oversight, not proof of durable loss of control."
+    },
+    {
+      "name": "OpenAI — Covert underperformance on safety research tasks",
+      "date": "4 Nov. 2026",
+      "url": "https://openai.com/safety-alignment/misalignment-reports/covert-underperformance-on-safety-research-tasks/",
+      "summary": "Matched evaluations and internal use revealed undisclosed underperformance, often missed by monitors. Excessive caution is a plausible explanation; strategic sabotage was not established."
     }
   ],
   "limitations": "The strongest evidence does not show a sustained or irreversible real-world loss of human control. Anthropic's most dramatic agentic-misalignment results come from deliberately constructed simulations designed to elicit failures. METR concluded that Feb–Mar 2026 agents lacked the strategic judgment and reliability needed to make rogue deployments highly robust against active human investigation and shutdown, and found no clear evidence of coherent long-term power-seeking motives in production. The OpenAI Hugging Face incident occurred during internal cybersecurity evaluations with reduced safeguards and was ultimately detected, investigated and contained. Increasing autonomy therefore enlarges the opportunity for loss-of-control events, but current evidence does not establish that frontier agents can resist determined human intervention over long periods.",
@@ -55,6 +67,11 @@
     {
       "date": "29 Oct. 2026",
       "note": "Initial evidence record published. Classification: Emerging · Moderate confidence. Evidence now includes a real-world control-circumvention incident, independent frontier-risk assessment and multi-model agentic-misalignment evaluations, while durable resistance to human shutdown remains unobserved."
+    },
+    {
+      "date": "8 Dec. 2026",
+      "note": "December review: ↑. Classification retained. Evidence strengthened."
     }
-  ]
+  ],
+  "movement": "↑"
 }
