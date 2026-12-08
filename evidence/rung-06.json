@@ -28,6 +28,12 @@
       "date": "Sep. 2026",
       "summary": "A quantitative framework models the feedback loops required for recursive acceleration. Its calibration concludes that current feedback loops appear to be strengthening but are not yet strong enough to generate self-sustaining acceleration.",
       "url": "https://arxiv.org/abs/2609.15802"
+    },
+    {
+      "name": "METR — AI R&D capability update",
+      "date": "20 Nov. 2026",
+      "url": "https://metr.org/blog/2026-11-20-q4-2026-capability-update/",
+      "summary": "Models perform strongly on coding and optimization tasks. Developer-specific acceleration signals are uncertain; the overall public frontier index shows no clear acceleration, and research judgment remains limited."
     }
   ],
   "limitations": "The central proposition is stronger than merely showing repeated self-improvement. AIDE² demonstrates successive retained improvements, but not that each generation improves the next generation faster than the previous one; evidence on whether the improved agents became better at producing further improvements is inconclusive. Frontier-lab productivity data show increasing AI contribution to R&D, but they do not isolate a self-sustaining recursive effect from better base models, more compute, greater agent usage, human engineering, or ordinary organizational learning. Research-direction setting, evaluation quality, compute, data, experimental throughput and human steering remain potential bottlenecks. Current economic calibration specifically finds the feedback below the threshold for self-sustaining acceleration.",
@@ -47,6 +53,11 @@
     {
       "date": "29 Oct. 2026",
       "note": "Initial full evidence review published. Classification retained at Emerging; confidence Moderate. Evidence supports strengthening precursors and bounded recursive loops, but not yet sustained accelerating feedback."
+    },
+    {
+      "date": "8 Dec. 2026",
+      "note": "December review: —. Classification retained. No material change identified."
     }
-  ]
+  ],
+  "movement": "—"
 }
